@@ -28,7 +28,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/x2dE6n4N0B4l9zdR2">
+  <a href="https://share.google/gtjdFajeLM4doNJ7x">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-6B21A8?style=for-the-badge&logo=google&labelColor=1C1917&color=6EE7B7" alt="Open the Guide" />
   </a>
 </div>
@@ -194,7 +194,7 @@ Plan ban waves.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/x2dE6n4N0B4l9zdR2">
+  <a href="https://share.google/gtjdFajeLM4doNJ7x">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-6B21A8?style=for-the-badge&logo=google&labelColor=1C1917&color=6EE7B7" alt="Start the Guide" />
   </a>
 </div>
@@ -315,7 +315,7 @@ Yes — reproducible.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/x2dE6n4N0B4l9zdR2">
+  <a href="https://share.google/gtjdFajeLM4doNJ7x">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-6B21A8?style=for-the-badge&logo=google&labelColor=1C1917&color=6EE7B7" alt="Open the Guide" />
   </a>
 </div>
